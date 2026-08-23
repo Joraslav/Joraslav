@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 About Me:
+# <br><br>Hi! I'm **Joraslav**, a developer passionate about building high-performance computing systems and applications in **C++**.<br><br>## 🔭 My Professional Interests<br><br>My core expertise lies in C++ development, where I build both application software and complex computational systems. I'm particularly interested in:<br><br>*   **Computational Systems & Algorithms** – designing efficient solutions for data processing and analysis.<br>*   **Reinforcement Learning** – developing and implementing RL models in C++.<br>*   **Data Analysis & Geometric Computing** – working with 3D models, parsing, and data visualization.<br>*   **Applied C++ Applications** – creating practical tools, from log analyzers to data management systems.<br><br>## 🛠️ My Projects & Achievements<br><br>My repositories showcase several key projects that demonstrate my skills:<br><br>*   **[STL-Distance](https://github.com/Joraslav/STL-Distance)** – A C++ project for computing the minimum distance between 3D models in STL format using GJK, KD-tree, and AABB-tree algorithms.<br>*   **[MiniParserVisualizer](https://github.com/Joraslav/MiniParserVisualizer)** – A console application for parsing point files (TXT, BIN, JSON) and visualizing them with Python.<br>*   **[recipes-core](https://github.com/Joraslav/recipes-core)** – A C++23 application for storing kitchen inventory and recipes in SQLite, with export to console, JSON, and YAML. Supports filtering recipes that are cookable with available stock.<br>*   **[check-list](https://github.com/Joraslav/check-list)** – A utility for managing daily tasks.<br>*   **[log_analyzer](https://github.com/Joraslav/log_analyzer)** – A mini log analyzer for small projects.<br><br>Additionally, I've developed a Telegram bot (source code available in the [recipes-core](https://github.com/Joraslav/recipes-core) repository) and actively study and apply object-oriented programming, as demonstrated by my **[OOP coursework](https://github.com/Joraslav/Control-Work-2-course)**.<br><br>## 📈 GitHub Activity<br><br>I contribute to my projects regularly, as reflected in my GitHub activity. Over the past year, I've made **218** contributions, continuously working to improve my developments.<br><br>## 💬 Get in Touch<br><br>If my projects interest you or you'd like to discuss collaboration, I'm always open to new connections and exciting challenges!
 
-<!--
-**Joraslav/Joraslav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yar.mozg2002@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=flat&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=flat&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Joraslav&theme=city_lights&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Joraslav&theme=city_lights&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Joraslav&theme=city_lights&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Joraslav&theme=default&no-frame=true&no-bg=false&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=Joraslav&icon=0)](https://visitcount.itsvg.in)
